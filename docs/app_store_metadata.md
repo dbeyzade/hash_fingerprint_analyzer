@@ -32,7 +32,7 @@ https://dogukanbeyzade.github.io/hash_fingerprint_analyzer/support/
 https://your-domain.example
 
 ## Privacy Policy URL
-https://your-domain.example/privacy
+https://dbeyzade.github.io/hash_fingerprint_analyzer/privacy/
 
 ## Notes for App Review
 The app processes user-entered or user-provided hex data locally on device. No account is required. No external data collection is performed by default.
