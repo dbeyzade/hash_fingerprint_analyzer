@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hash Fingerprint Analyzer | Support</title>
+    <meta
+      name="description"
+      content="Official support page for Hash Fingerprint Analyzer. Get help, contact support, and find quick answers."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a" aria-hidden="true"></div>
+    <div class="bg-orb orb-b" aria-hidden="true"></div>
+
+    <header class="hero">
+      <nav class="top-nav">
+        <div class="brand-pill">
+          <span class="dot"></span>
+          Hash Fingerprint Analyzer
+        </div>
+        <a class="ghost-link" href="mailto:dbeyzade@hotmail.com">Contact Support</a>
+      </nav>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">Official Support</p>
+        <h1>Fast Help for Your Hex Analysis Workflow</h1>
+        <p class="lead">
+          Need assistance with analysis behavior, app usage, or release-related questions?
+          Reach out directly and get practical support.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:dbeyzade@hotmail.com?subject=Hash%20Fingerprint%20Analyzer%20Support%20Request">
+            Email Support
+          </a>
+          <a class="btn btn-secondary" href="#faq">View FAQ</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section reveal" aria-label="Highlights">
+        <h2>What We Can Help With</h2>
+        <div class="grid cards">
+          <article class="card">
+            <h3>Setup & Updates</h3>
+            <p>
+              Guidance for installation, version updates, and iOS build or TestFlight questions.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Analysis Results</h3>
+            <p>
+              Clarifications about spectrogram outputs, fingerprint matches, and similarity interpretation.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Performance Issues</h3>
+            <p>
+              Help diagnosing app freezes, unexpected errors, or large-input processing constraints.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" class="section reveal" aria-label="Frequently Asked Questions">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>How do I submit a support request?</summary>
+            <p>
+              Send an email to
+              <a href="mailto:dbeyzade@hotmail.com">dbeyzade@hotmail.com</a>
+              and include your app version, device model, and a short problem description.
+            </p>
+          </details>
+          <details>
+            <summary>What details should I include for technical issues?</summary>
+            <p>
+              Include sample input (if possible), steps to reproduce, expected behavior, and actual behavior.
+              Screenshots are very helpful.
+            </p>
+          </details>
+          <details>
+            <summary>Do you support feature requests?</summary>
+            <p>
+              Yes. Share your proposed workflow and why it matters. Feature requests are reviewed for roadmap fit.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section reveal contact-block" aria-label="Contact">
+        <h2>Contact</h2>
+        <p class="lead small">
+          Primary support email:
+          <a href="mailto:dbeyzade@hotmail.com">dbeyzade@hotmail.com</a>
+        </p>
+        <a class="btn btn-primary" href="mailto:dbeyzade@hotmail.com?subject=Support%20Request">
+          Open Email Draft
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Hash Fingerprint Analyzer. All rights reserved.</p>
+    </footer>
+
+    <script>
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in-view');
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
